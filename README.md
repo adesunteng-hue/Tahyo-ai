@@ -1,18 +1,29 @@
 # Tahyo AI
 
-Chatbot Tahyo AI
-
-- Baca riwayat chat
-- Jawaban nyambung
-- Pakai API
-- Mode aktif 1 jam
-- Dibuat oleh kamu
+Tahyo AI adalah proyek chatbot sederhana yang dibuat untuk belajar coding, desain tampilan, dan percakapan AI.
 
 ## Fitur
-- Chat modern
-- Ingat obrolan
-- Timer 1 jam
-- Gratis (tergantung kuota API)
+- Tampilan chat modern
+- Logo robot di pesan AI
+- Logo web Tahyo AI
+- Timer aktif 1 jam
+- Menyimpan riwayat chat di browser
+- Jawaban otomatis sederhana
+- Tampilan mobile-friendly
+
+## Teknologi
+- HTML
+- CSS
+- JavaScript
+- Frontend only (belum terhubung API)
+
+## Cara Menjalankan
+1. Download file proyek
+2. Buka file `index.html` di browser
+3. Mulai ngobrol dengan Tahyo AI
 
 ## Catatan
-Jangan upload API Key! Taruh di Environment Variable.
+Proyek ini masih versi frontend. Nanti bisa ditambahkan koneksi AI API kalau sudah siap.
+
+## Dibuat oleh
+Kamu
